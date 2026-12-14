@@ -1,0 +1,6 @@
+[server]
+# 무료 호스팅 메모리(약 1~2.7GB)를 넘지 않도록 업로드 크기를 제한 (MB)
+maxUploadSize = 100
+
+[browser]
+gatherUsageStats = false
